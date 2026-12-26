@@ -30,3 +30,9 @@ Um sistema para **controlar os clientes de uma locadora de veículos** que permi
 ## Link do Figma
 (https://www.figma.com/make/vz8caOQUn6wP9PjA2XEux8/Hover-Reveal-Card?t=KMWW6V7EHG8KBBtb-1)
 
+## Teste com uma pessoa
+
+- Quem testou: colega de outro curso, que não conhecia o projeto nem tinha visto o código.
+- Tarefa: cadastrar um cliente e depois remover outro, sem nenhuma explicação.
+- Onde travou 1: ao preencher o CPF, ficou em dúvida se podia digitar com pontos e traço ou só os números, e errou o tamanho na primeira tentativa. O erro "O CPF precisa ter 11 dígitos." apareceu junto do campo e ela corrigiu sozinha, mas só depois de errar.
+  → Vou formatar o CPF automaticamente enquanto a pessoa digita (000.000.000-00) e deixar o exemplo dentro do campo, para ela não precisar adivinhar.
